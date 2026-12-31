@@ -1,177 +1,143 @@
-# Lesson 16 - Turtle (Part 2)
+# Lesson 16 - Turtle Graphics Advanced Projects
 
-## Recap 1: Quadruple the Number
-Create a function that takes in a number and quadruples it
+**To see the turtle window:**
+1. Open the "Ports" tab (next to "Terminal").
+2. Find port 6080 and click the globe icon ("Open in Browser").
 
-1. Create a function named quadrupleNumber() that takes in 1 argument
-2. The function should take in a number, and return the quadrupled
-   value of the number
-4. Using the quadrupleNumber() function, print the quadruples of the
-   following numbers:
-    105 (ans: 420)
-    24 (ans: 96)
-    402 (ans: 1608)
-    594 (ans: 2376)
+**To run your code again:**
+Click the terminal and press Ctrl + C to stop the last run first.
 
 ----------------------------------------------------------------------
 
-## Recap 2: Shape Creator
-You want to create a shape creator program that will draw any shape
-you want simply by giving the program the length and number of sides
-that the shape must have.
+## Task 1: Nested Loops
 
-To do this, you need to create a function with 2 parameters:
-1. 'length'
-2. 'num_sides'
+**Task 1a**:
+Draw a square using a 'for' loop.
 
-1. Create a function called drawShape() that takes in the length
-   of the sides, as well as the number of sides.
-2. The function should draw a shape with the length of sides and
-   the number of sides given
-3. Using the shapeDrawer() function, draw the following:
-**Recap 2a**:
-    Square (4 sides)
-**Recap 2b**:
-    Hexagon (6 sides)
-**Recap 2c**:
-    Octagon (8 sides)
+1. Import the 'turtle' library
+2. Create a turtle called 't' using 'turtle.Turtle()'
+3. Using a 'for' loop, draw a square:
+        Number of sides: 4
+        Turn: 90 degrees to the right
+        Length: 100
+4. End off with 'turtle.done()' to keep the window open
+
+**Task 1b**:
+Modify your code from Task 1a to draw 3 squares in a row.
+
+1. Add a new 'for' loop above your square loop. It repeats 3 times.
+2. Move your square loop inside the new loop (select it, then press
+   Tab)
+3. After each square, move forward 100
+
+----------------------------------------------------------------------
+
+## Task 2: Spirographs
+
+A spirograph is one shape drawn again and again, turned a little
+each time.
+
+**Task 2a**:
+Modify your code from Task 1b to draw a spirograph.
+
+1. Change the outer loop to repeat 36 times
+2. Remove the line that moves forward after each square. Turn right
+   by 10 degrees there instead.
+3. Use '.speed()' to draw faster
+4. Use '.color()' to change the colour
+
+**Task 2b**:
+Change the inner loop to make a spirograph from each of these shapes:
+
+1. Triangle: 3 sides, turn 120
+2. Hexagon: 6 sides, turn 60
+3. Octagon: 8 sides, turn 45
+4. Star: 5 points, turn 144
+
+----------------------------------------------------------------------
+
+## Task 3: Rainbow Spiral
+
+Draw a spiral that grows and changes colour.
+
+1. Import the 'turtle' library, and create a turtle called 't'
+2. Make the turtle draw fast
+3. Create a list of colours
+4. Create a variable called 'length' and assign '3' to it
+5. Using a 'for' loop, repeat 20 times
+6. Inside it, use a second 'for' loop to go through every colour in
+   the list:
+        a. Set the turtle to that colour
+        b. Move forward by 'length'
+        c. Turn right by 91 degrees
+        d. Add 3 to 'length'
+7. End off with 'turtle.done()'
+
+**Bonus**
+Turn a little more than 72 degrees, or a little more than 144
+degrees, to make other spirals.
+
+----------------------------------------------------------------------
+
+## Task 4: Pizza Generator
+
+Create a program that asks the user for pizza toppings, draws a
+pizza, and places the toppings on it.
+
+**Task 4a**: Toppings list
+
+1. Print a welcome message
+2. Create an empty list called 'toppings'
+3. Using a 'while' loop, ask the user for a topping
+4. Add each topping to the list, and print what was added
+5. End the loop when the user types "cook"
+6. Print the list
+
+### Example:
+    Topping? olive
+    Added olive
+    Topping? ham
+    Added ham
+    Topping? cook
+    ['olive', 'ham']
+
+**Task 4b**: Pizza base
+
+Add to your code from Task 4a.
+
+1. Import the 'turtle' and 'random' libraries
+2. Create a turtle called 't'
+3. Draw a filled "peru" circle with a radius of 200
+4. Draw a filled "gold" circle with a radius of 180 on top of it
+5. End off with 'turtle.done()'
 
 Hint:
-The interior angle of a shape with n sides is given with the formula
-180 - (360 / n)
-
-You may refer to the following as a guide:
-1. Import 'turtle' library
-2. Set up a window
-3. Create a turtle object and lift the pen to move without drawing
-4. Define 'drawShape' function to draw a regular polygon based on
-   specified length and number of sides
-
-----------------------------------------------------------------------
-
-## Recap 3: Drawing a house
-You have been tasked to draw a house (made of a square and a triangle)
-
-Using the 'drawShape' function you have just created, create a house
-by first drawing a square, then a triangle above the square.
-
-1. The house is made up of a 100x100 square and a triangle that is
-   100 units long each side.
-2. The triangle must be connected to the square
-
-You may refer to the following as a guide:
-1. (Recap 2) - Import 'turtle' library
-2. (Recap 2) - Set up a window
-3. (Recap 2) - Create a turtle object and lift the pen to move
-   without drawing
-4. (Recap 2) - Define 'drawShape' function to draw a regular polygon
-   based on specified length and number of sides
-5. (NEW!) - Define 'drawHouse' function that uses the 'drawShape'
-   function to combine a square and a triangle
-
-----------------------------------------------------------------------
-
-## Recap 4: Drawing a town
-You would like to create a small town of houses.
-
-Modify your answer to the previous task by turning it into a new
-'drawHouse()' function.
-
-Then using a nested 'for' loop and the 'drawHouse()' function that
-you have just created, draw a grid of 3 x 3 houses.
-
-You may refer to the following as a guide:
-1. (Recap 2) - Import 'turtle' library
-2. (NEW!) - Set up a 600x600 window
-3. (Recap 2) - Create a turtle object and lift the pen to move
-   without drawing
-4. (Recap 2) - Define 'drawShape' function to draw a regular polygon
-   based on specified length and number of sides
-5. (Recap 3) - Define 'drawHouse' function that uses the 'drawShape'
-   function to combine a square and a triangle
-6. (NEW!) - Move turtle to starting position at (-200,200)
-7. (NEW!) - Use loops to draw a 3x3 grid of houses, moving the turtle
-   as needed between houses and rows
-
-----------------------------------------------------------------------
-
-## Task 1: Creating a turtle window
-By creating and using the following function, create a turtle window
-that is 300(w) x 500(h):
-
-setup_screen(screenWidth, screenHeight)
-* Returns a window that is screenWidth x screenHeight
+A circle starts drawing from its bottom. To put the middle of the
+circle at (0, 0), lift the pen and go to the bottom of the circle
+first.
 
 You will require the following:
-1. import turtle
-2. turtle.Screen()
-3. .setup(width=???, height=???)
-4. return
-5. 'screenWidth' variable
-6. 'screenHeight' variable
-
-----------------------------------------------------------------------
-
-## Task 2: Creating a turtle object
-By creating and using the following function, create a blue circular
-turtle object with its pen lifted:
-
-create_blue_ball()
-* Returns a blue circular turtle object with pen lifted
-
-You will require the following:
-1. turtle.Turtle()
-2. .shape()
+1. .penup() and .pendown()
+2. .goto()
 3. .color()
-4. .penup()
-5. return
+4. .begin_fill() and .end_fill()
+5. .circle()
 
-----------------------------------------------------------------------
+**Task 4c**: Place the toppings
 
-## Task 3: Moving turtle object
-By creating and using the following function, move the turtle object
-by 'dx' and 'dy' in a forever loop:
+Add to your code from Task 4b.
 
-move_ball(ball, dx, dy)
-* Move ball by 'dx' and 'dy'
+1. Remove 'turtle.done()' from the end of your code
+2. Using a 'for' loop, go through the 'toppings' list
+3. Inside it, use a second 'for' loop that repeats a random number of
+   times, between 10 and 15:
+        a. Create 'x' and 'y' variables. Assign each a random value
+           between -130 and 130.
+        b. Lift the pen, go to 'x' and 'y', then put the pen down
+        c. Using 'if' and 'elif', draw a different shape for each
+           topping. Design your own!
+4. End off with 'turtle.done()'
 
-You will require the following:
-1. .setx()
-2. .xcor()
-3. .sety()
-4. .ycor()
-5. 'dx' variable
-6. 'dy' variable
-
-----------------------------------------------------------------------
-
-## Task 4: Detecting edge
-**Task 4a: x-axis**
-By creating and using the following function, reverse the x-direction
-that the turtle object is moving when it touches the left/right side
-of the window:
-
-check_x(ball, screenWidth)
-* Returns 'True' if ball is beyond window in the x-axis
-
-You will require the following:
-1. .xcor()
-2. screenWidth/2
-3. or
-4. -screenWidth/2
-5. *= -1
-
-**Task 4b: y-axis**
-By creating and using the following function, reverse the y-direction
-that the turtle object is moving when it touches the top/bottom side
-of the window:
-
-check_y(ball, screenHeight)
-* Returns 'True' if ball is beyond window in the y-axis
-
-You will require the following:
-1. .ycor()
-2. screenHeight/2
-3. or
-4. -screenHeight/2
-5. *= -1
+Note:
+The words in your 'if' conditions must match the toppings that the
+user types.
