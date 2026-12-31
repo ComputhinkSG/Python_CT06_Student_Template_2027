@@ -102,13 +102,14 @@ The output should be one of the following:​
 
 Write a program that asks the user to enter a number. The
 program then tells the user whether the number is even
-(True) or odd (False).
+or odd.
 
 Your program needs to:
 1. Ask user for an integer input.
 2. Check if there is any remainder when user input is divided
    by 2 (using '%').
-3. Print 'True' if number is even, otherwise print 'False'.
+3. Print "The number is even." if the number is even, otherwise
+   print "The number is odd."
 
 ---------------------------------------------------------------
 
@@ -127,7 +128,7 @@ Your program needs to:
 
 ---------------------------------------------------------------
 
-## Challenge 1: Multiple Check Program
+## Challenge 1: Quiz Game
 
 Create a console-based quiz game that tests the user on general
 knowledge questions. The game will keep track of the user’s score
