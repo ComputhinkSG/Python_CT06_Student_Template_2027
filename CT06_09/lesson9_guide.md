@@ -1,4 +1,4 @@
-# Lesson 9 - Flowcharts
+# Lesson 9 - If Statements and Flowcharts
 
 # Recap 1: Dice Roll Simulator
 Generate and print 3 random numbers between 1 and 6, followed
@@ -25,7 +25,7 @@ All numbers are even/odd: True
 --------------------------------------------------------------
 
 # Task 1: Flowchart for Library Reminder
-Draw out the flowchart (on draw.io) of a program
+Draw out the flowchart (on paper or on draw.io) of a program
 to remind borrowers to return their books
 
 1. Ask the user to input the number of days a book has been
@@ -49,9 +49,9 @@ Hint: remember to typecast your variables!
 
 --------------------------------------------------------------
 
-# Task 4: Apple Shop
-**Task 4a**:
-Draw out the flowchart (on draw.io) of a program for
+# Task 3: Apple Shop
+**Task 3a**:
+Draw out the flowchart (on paper or on draw.io) of a program for
 the user to buy apples and calculate the price.
 
 Each apple costs $1
@@ -60,17 +60,17 @@ Each apple costs $1
 2. If the user wants to buy more than 10 apples:
    print "You will get a 10% discount for buying that many
    apples!"
-4. Print the price of the purchase
+3. Print the price of the purchase
 
-**Task 4b**:
+**Task 3b**:
 Translate the flowchart that you have drawn (shown on screen)
 into Python code.
 
 --------------------------------------------------------------
 
-# Task 5: Fruits Shop
-**Task 5a**:
-Draw out the flowchart (on a draw.io) of a program for
+# Task 4: Fruits Shop
+**Task 4a**:
+Draw out the flowchart (on paper or on draw.io) of a program for
 the fruit shop, "FruitiFresh". FruitiFresh sells 2 fruits,
 Apple & Orange with the following pricing scheme:
 
@@ -87,6 +87,10 @@ You want to create a program that:
    want to buy.
 2. Print total price of the fruits
 
-**Task 5b**:
+**Task 4b**:
 Translate the flowchart that you have drawn (shown on screen)
 into Python code.
+
+**Bonus**
+Modify your program so that the discount only applies to the fruits
+after the first 5.
