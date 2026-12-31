@@ -106,10 +106,10 @@ get the correct answer.
    format:
     "What is 3 + 5?"
 4. If the user gets the correct answer:
-    Print "That's correct!
+    print "That's correct!"
+    End the 'while' loop
 5. Else:
     print "Wrong! Try again"
-    End the 'while' loop
     
 **Bonus**
 Some ideas to improve on the above program:
