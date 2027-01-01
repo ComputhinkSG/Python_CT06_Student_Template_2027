@@ -1,11 +1,17 @@
 # Lesson 16 - Turtle Graphics Advanced Projects
 
-**To see the turtle window:**
-1. Open the "Ports" tab (next to "Terminal").
-2. Find port 6080 and click the globe icon ("Open in Browser").
+**To see your turtle:**
+1. Click Run once. The terminal will look stuck. That is normal.
+2. Open the "Ports" tab (next to "Terminal").
+3. Click the globe icon on "Turtle window (open this one)", port 6080.
+
+Keep the turtle tab open. You can use it every time you run your code.
 
 **To run your code again:**
-Click the terminal and press Ctrl + C to stop the last run first.
+1. Click the X on the turtle window to close it.
+2. Click Run. Then go back to the turtle tab.
+
+If the program does not stop, click the bin icon on the terminal.
 
 ----------------------------------------------------------------------
 
