@@ -17,7 +17,7 @@ message.
 ### Sample output:
 "Happy <Age>th birthday <Name>! <Message>"
 
------------------------------a----------------------------------
+---------------------------------------------------------------
 
 ## Task 1: Repeated Sentence Loop
 
